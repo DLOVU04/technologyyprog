@@ -8,7 +8,7 @@
 ## Файлы
 
 ```
-blockchain_oop/
+творческое задание/
 ├── student_client_Petin_Stanislav.py  # решение
 ├── zadanie_blockchain_oop.docx        # задание
 └── README.md
